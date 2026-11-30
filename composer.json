@@ -23,6 +23,7 @@
 		"barryvdh/laravel-debugbar": "^3.16.2",
 		"fakerphp/faker": "^1.24.1",
 		"filp/whoops": "^2.18.4",
+		"jlbelanger/ci": "dev-main#ee47ee8edbcf41b85ecdb8f6d72eb19e3bedcf78",
 		"mockery/mockery": "^1.6.12",
 		"nunomaduro/collision": "^8.8.3",
 		"phpunit/phpunit": "^12.5.4",
@@ -42,6 +43,12 @@
 	},
 	"minimum-stability": "dev",
 	"prefer-stable": true,
+	"repositories": [
+		{
+			"type": "vcs",
+			"url": "git@github.com:jlbelanger/ci.git"
+		}
+	],
 	"config": {
 		"discard-changes": true,
 		"optimize-autoloader": true,
