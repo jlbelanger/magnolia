@@ -1,7 +1,7 @@
-@import url('utilities/variables');
-@import url('components/modal');
-@import url('components/notes');
-@import url('components/spinner');
-@import url('components/table');
-@import url('components/toast');
-@import url('layout/admin');
+@import url('utilities/variables.css');
+@import url('components/modal.css');
+@import url('components/notes.css');
+@import url('components/spinner.css');
+@import url('components/table.css');
+@import url('components/toast.css');
+@import url('layout/admin.css');
